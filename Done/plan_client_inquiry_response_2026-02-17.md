@@ -127,7 +127,7 @@ None - high priority, should be executed immediately after approval
 ---
 
 **Action:** Send Email
-**To:** tf797855@gmail.com
+**To:** 
 **Subject:** Re: New Client Project Inquiry - AI Implementation Timeline
 **Body:** [See Step 1 above]
 **Priority:** High
