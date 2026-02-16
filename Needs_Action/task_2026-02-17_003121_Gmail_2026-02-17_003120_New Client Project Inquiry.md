@@ -7,7 +7,7 @@ Status: Unprocessed
 ---
 Source: Gmail
 Email_ID: 19c5b9d2d43c8921
-From: TEHREEM FATIMA <tf797855@gmail.com>
+From: TEHREEM FATIMA
 Subject: New Client Project Inquiry
 Detected_At: 2026-02-17_003120
 Status: Unprocessed
@@ -16,7 +16,7 @@ Tags: #email
 
 # Email: New Client Project Inquiry
 
-**From:** TEHREEM FATIMA <tf797855@gmail.com>
+**From:** TEHREEM FATIMA
 
 **Date:** Sat, 14 Feb 2026 10:05:48 +0000
 
